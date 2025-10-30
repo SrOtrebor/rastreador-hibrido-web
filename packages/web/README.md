@@ -1,4 +1,4 @@
-# Meshtastic Web
+# Rastreador Híbrido Web
 
 <!--Project specific badges here-->
 
@@ -9,10 +9,10 @@
 
 ## Overview
 
-Official [Meshtastic](https://meshtastic.org) web interface, that can be hosted
-or served from a node
+Interfaz web oficial de Rastreador Híbrido, que puede ser alojada
+o servida desde un nodo
 
-**[Hosted version](https://client.meshtastic.org)**
+
 
 ## Stats
 
@@ -26,11 +26,8 @@ compatible runtime such as [Docker](https://www.docker.com/) or
 [Nginx 1.27](https://hub.docker.com/_/nginx)
 
 ```bash
-# With Docker
-docker run -d -p 8080:8080 --restart always --name Meshtastic-Web ghcr.io/meshtastic/web
-
 #With Podman
-podman run -d -p 8080:8080 --restart always --name Meshtastic-Web ghcr.io/meshtastic/web
+podman run -d -p 8080:8080 --restart always --name Rastreador-Hibrido-Web ghcr.io/meshtastic/web
 ```
 
 ## Release Schedule
@@ -50,9 +47,9 @@ Our release process follows these guidelines:
 
 ```bash
 # With Docker
-docker run -d -p 8080:8080 --restart always --name Meshtastic-Web ghcr.io/meshtastic/web:nightly
+docker run -d -p 8080:8080 --restart always --name Rastreador-Hibrido-Web ghcr.io/meshtastic/web:nightly
 #With Podman
-podman run -d -p 8080:8080 --restart always --name Meshtastic-Web ghcr.io/meshtastic/web:nightly
+podman run -d -p 8080:8080 --restart always --name Rastreador-Hibrido-Web ghcr.io/meshtastic/web:nightly
 ```
 
 > [!WARNING]
@@ -75,7 +72,7 @@ Each nightly build is tagged with:
 ### Feedback
 
 If you encounter any issues with nightly builds, please report them in our
-[issues tracker](https://github.com/meshtastic/web/issues). Your feedback helps
+[rastreador de incidencias]. Your feedback helps
 improve the stability of future releases
 
 ## Development & Building
@@ -115,7 +112,7 @@ pnpm run package
 
 ### Why pnpm?
 
-Meshtastic Web uses pnpm as its package manager for several compelling
+Rastreador Híbrido Web usa pnpm as its package manager for several compelling
 reasons:
 
 -   **Efficient Storage**: pnpm uses content-addressable storage, avoiding duplication
@@ -131,24 +128,7 @@ reasons:
 
 ### Contributing
 
-We welcome contributions! Here’s how the deployment flow works for pull
-requests:
-
--   **Preview Deployments:**\
-    Every pull request automatically generates a preview deployment on Vercel.
-    This allows you and reviewers to easily preview changes before merging.
-
--   **Staging Environment (`client-test`):**\
-    Once your PR is merged, your changes will be available on our staging site:
-    [client-test.meshtastic.org](https://client-test.meshtastic.org/).\
-    This environment supports rapid feature iteration and testing without
-    impacting the production site.
-
--   **Production Releases:**\
-    At regular intervals, stable and fully tested releases are promoted to our
-    production site: [client.meshtastic.org](https://client.meshtastic.org/).\
-    This is the primary interface used by the public to connect with their
-    Meshtastic nodes.
+We welcome contributions!
 
 Please review our
 [Contribution Guidelines](https://github.com/meshtastic/web/blob/main/packages/web/CONTRIBUTING.md)

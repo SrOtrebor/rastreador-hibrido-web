@@ -11,8 +11,8 @@
     "nodes": "Nodos"
   },
   "app": {
-    "title": "Meshtastic",
-    "logo": "Meshtastic Logo"
+    "title": "Rastreador Híbrido",
+    "logo": "Rastreador Híbrido Logo"
   },
   "sidebar": {
     "collapseToggle": {
@@ -145,7 +145,7 @@
   },
   "nodeName": {
     "label": "Node name/number",
-    "placeholder": "Meshtastic 1234"
+    "placeholder": "Rastreador Híbrido 1234"
   },
   "airtimeUtilization": {
     "label": "Airtime Utilization (%)",
@@ -223,7 +223,7 @@
     "fallbackError": "{{error}}"
   },
   "footer": {
-    "text": "Powered by <0>▲ Vercel</0> | Meshtastic® is a registered trademark of Meshtastic LLC. | <1>Legal Information</1>",
+    "text": "Powered by <0>▲ Vercel</0> | Rastreador Híbrido® is a registered trademark of Rastreador Híbrido LLC. | <1>Legal Information</1>",
     "commitSha": "Commit SHA: {{sha}}"
   }
 }

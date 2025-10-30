@@ -41,7 +41,7 @@ export default defineConfig(({ mode }) => {
       createHtmlPlugin({
         inject: {
           data: {
-            title: isTest ? "Meshtastic Web (TEST)" : "Meshtastic Web",
+            title: isTest ? "Rastreador Híbrido Web (TEST)" : "Rastreador Híbrido Web",
             cookieYesScript:
               isProd && env.VITE_COOKIEYES_CLIENT_ID
                 ? `<script async src="https://cdn-cookieyes.com/client_data/${env.VITE_COOKIEYES_CLIENT_ID}/script.js"></script>`

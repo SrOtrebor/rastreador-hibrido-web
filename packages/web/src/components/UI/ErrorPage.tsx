@@ -35,7 +35,7 @@ export function ErrorPage({ error }: { error: Error }) {
                 <Link
                   key="github"
                   href={newGithubIssueUrl({
-                    repoUrl: "https://github.com/meshtastic/web",
+                    repoUrl: "https://github.com/rastreador-hibrido/web",
                     template: "bug.yml",
                     title:
                       "[Bug]: An unhandled error occurred. <Add details here>",
@@ -57,7 +57,7 @@ export function ErrorPage({ error }: { error: Error }) {
         <div className="hidden md:block md:max-w-64 lg:max-w-80 w-full aspect-suqare">
           <img
             src="/chirpy.svg"
-            alt="Chirpy the Meshtastic error"
+            alt="Chirpy the Rastreador Híbrido error"
             className="max-w-full h-auto"
           />
         </div>

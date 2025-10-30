@@ -1,16 +1,31 @@
 {
-	"name": "Meshtastic",
-	"short_name": "Web Client",
+	"name": "Rastreador Híbrido",
+	"short_name": "Rastreador",
 	"start_url": ".",
-	"description": "Meshtastic Web App",
+	"description": "Aplicación de Rastreador Híbrido",
 	"icons": [
 		{
 			"src": "/logo.svg",
 			"sizes": "any",
 			"type": "image/svg+xml"
+		},
+		{
+			"src": "/apple-touch-icon.png",
+			"type": "image/png",
+			"sizes": "180x180"
+		},
+		{
+			"src": "/pwa-192x192.png",
+			"type": "image/png",
+			"sizes": "192x192"
+		},
+		{
+			"src": "/pwa-512x512.png",
+			"type": "image/png",
+			"sizes": "512x512"
 		}
 	],
-	"theme_color": "#67ea94",
-	"background_color": "#67ea94",
+	"theme_color": "#0D47A1",
+	"background_color": "#0D47A1",
 	"display": "standalone"
 }

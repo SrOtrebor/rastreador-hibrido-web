@@ -13,14 +13,10 @@ export type Lang = {
 export type LangCode = Lang["code"];
 
 export const supportedLanguages: Lang[] = [
-  { code: "fi", name: "Suomi", flag: "🇫🇮" },
-  { code: "de", name: "Deutsch", flag: "🇩🇪" },
-  { code: "en", name: "English", flag: "🇺🇸" },
-  { code: "fr", name: "Français", flag: "🇫🇷" },
-  { code: "sv", name: "Svenska", flag: "🇸🇪" },
+  { code: "es", name: "Español", flag: "🇪🇸" },
 ];
 
-export const FALLBACK_LANGUAGE_CODE: LangCode = "en";
+export const FALLBACK_LANGUAGE_CODE: LangCode = "es-ES";
 
 i18next
   .use(Backend)
@@ -41,10 +37,6 @@ i18next
     },
     fallbackLng: {
       default: [FALLBACK_LANGUAGE_CODE],
-      fi: ["fi-FI", FALLBACK_LANGUAGE_CODE],
-      fr: ["fr-FR", FALLBACK_LANGUAGE_CODE],
-      sv: ["sv-SE", FALLBACK_LANGUAGE_CODE],
-      de: ["de-DE", FALLBACK_LANGUAGE_CODE],
     },
     fallbackNS: ["common", "ui", "dialog"],
     debug: import.meta.env.MODE === "development",

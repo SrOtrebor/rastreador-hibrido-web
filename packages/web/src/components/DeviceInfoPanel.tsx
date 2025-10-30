@@ -11,7 +11,7 @@ import type React from "react";
 import { Fragment } from "react";
 import { useTranslation } from "react-i18next";
 import BatteryStatus from "./BatteryStatus.tsx";
-import LanguageSwitcher from "./LanguageSwitcher.tsx";
+
 import ThemeSwitcher from "./ThemeSwitcher.tsx";
 import type { DeviceMetrics } from "./types.ts";
 import { Avatar } from "./UI/Avatar.tsx";
@@ -96,12 +96,7 @@ export const DeviceInfoPanel = ({
       onClick: setCommandPaletteOpen,
     },
 
-    {
-      id: "language",
-      label: t("language.changeLanguage"),
-      icon: Languages,
-      render: () => <LanguageSwitcher />,
-    },
+
   ];
 
   return (

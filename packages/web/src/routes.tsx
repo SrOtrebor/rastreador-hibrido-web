@@ -2,7 +2,7 @@ import { DialogManager } from "@components/Dialog/DialogManager.tsx";
 import type { useAppStore, useMessageStore } from "@core/stores";
 import { Dashboard } from "@pages/Dashboard/index.tsx";
 import MapPage from "@pages/Map/index.tsx";
-import MessagesPage from "@pages/Messages.tsx";
+
 import NodesPage from "@pages/Nodes/index.tsx";
 import ConfigPage from "@pages/Settings/index.tsx";
 import {
@@ -32,40 +32,9 @@ const indexRoute = createRoute({
   path: "/",
   component: Dashboard,
   loader: () => {
-    // Redirect to the broadcast messages page on initial load
-    return redirect({ to: "/messages/broadcast/0", replace: true });
+    // Redirect to the map page on initial load
+    return redirect({ to: "/map", replace: true });
   },
-});
-
-const messagesRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/messages",
-  component: MessagesPage,
-  beforeLoad: ({ params }) => {
-    const DEFAULT_CHANNEL = 0;
-
-    if (Object.values(params).length === 0) {
-      throw redirect({
-        to: `/messages/broadcast/${DEFAULT_CHANNEL}`,
-        replace: true,
-      });
-    }
-  },
-});
-
-export const messagesWithParamsRoute = createRoute({
-  getParentRoute: () => rootRoute,
-  path: "/messages/$type/$chatId",
-  component: MessagesPage,
-  parseParams: (params) => ({
-    type: z
-      .enum(["direct", "broadcast"])
-      .refine((val) => val === "direct" || val === "broadcast", {
-        message: 'Type must be "direct" or "broadcast".',
-      })
-      .parse(params.type),
-    chatId: z.coerce.number().int().min(0).max(4294967294).parse(params.chatId), // max is 0xffffffff - 1
-  }),
 });
 
 const mapRoute = createRoute({
@@ -153,8 +122,6 @@ const dialogWithParamsRoute = createRoute({
 
 const routeTree = rootRoute.addChildren([
   indexRoute,
-  messagesRoute,
-  messagesWithParamsRoute,
   mapRoute,
   mapWithParamsRoute,
   settingsRoute.addChildren([radioRoute, deviceRoute, moduleRoute]),

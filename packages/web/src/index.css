@@ -32,10 +32,10 @@
 }
 
 [data-theme="light"] {
-  --backgroundPrimary: #ffffff;
+  --backgroundPrimary: #F4F6F8;
   --textPrimary: #111132;
   --textSecondary: #64748b;
-  --link: #0b69bf;
+  --link: #0D47A1;
 
   --brightnessHover: 0.95;
   --brightnessPress: 1.05;
@@ -43,10 +43,10 @@
 }
 
 [data-theme="dark"] {
-  --backgroundPrimary: #0f172a;
-  --textPrimary: #ebebeb;
-  --textSecondary: #bdbdbd;
-  --link: #8ec9ff;
+  --backgroundPrimary: #0A2A5D;
+  --textPrimary: #FFFFFF;
+  --textSecondary: #a0aec0;
+  --link: #42A5F5;
 
   --brightnessHover: 1.1;
   --brightnessPress: 0.9;

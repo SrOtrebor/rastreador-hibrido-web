@@ -1,19 +1,16 @@
-# Meshtastic Web Monorepo
+# Rastreador Híbrido Web Monorepo
 
 [![CI](https://img.shields.io/github/actions/workflow/status/meshtastic/web/ci.yml?branch=main&label=Web%20CI&logo=github&color=yellow)](https://github.com/meshtastic/web/actions/workflows/ci.yml)
-[![CI](https://img.shields.io/github/actions/workflow/status/meshtastic/js/ci.yml?branch=master&label=JS%20CI&logo=github&color=yellow)](https://github.com/meshtastic/js/actions/workflows/ci.yml)
+[![CI](https.img.shields.io/github/actions/workflow/status/meshtastic/js/ci.yml?branch=master&label=JS%20CI&logo=github&color=yellow)](https://github.com/meshtastic/js/actions/workflows/ci.yml)
 [![CLA assistant](https://cla-assistant.io/readme/badge/meshtastic/web)](https://cla-assistant.io/meshtastic/web)
 [![Fiscal Contributors](https://opencollective.com/meshtastic/tiers/badge.svg?label=Fiscal%20Contributors&color=deeppink)](https://opencollective.com/meshtastic/)
-[![Vercel](https://img.shields.io/static/v1?label=Powered%20by&message=Vercel&style=flat&logo=vercel&color=000000)](https://vercel.com?utm_source=meshtastic&utm_campaign=oss)
+[![Vercel](https.img.shields.io/static/v1?label=Powered%20by&message=Vercel&style=flat&logo=vercel&color=000000)](https://vercel.com?utm_source=meshtastic&utm_campaign=oss)
 
 ## Overview
 
-This monorepo consolidates the official [Meshtastic](https://meshtastic.org) web
+This monorepo consolidates the official [Rastreador Híbrido](https://meshtastic.org) web
 interface and its supporting JavaScript libraries. It aims to provide a unified
-development experience for interacting with Meshtastic devices.
-
-> [!NOTE]
-> You can find the main Meshtastic documentation at https://meshtastic.org/docs/introduction/.
+development experience for interacting with Rastreador Híbrido devices.
 
 ### Projects within this Monorepo (`packages/`)
 

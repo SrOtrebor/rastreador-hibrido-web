@@ -1,8 +1,8 @@
 {
-  "name": "meshtastic-web",
+  "name": "rastreador-hibrido-web",
   "version": "2.6.6-0",
   "type": "module",
-  "description": "Meshtastic web client",
+  "description": "Cliente web Rastreador Híbrido",
   "license": "GPL-3.0-only",
   "repository": {
     "type": "git",

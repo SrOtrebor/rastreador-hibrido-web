@@ -18,7 +18,7 @@
   "import": {
     "description": "Se anulará la configuración actual de LoRa.",
     "error": {
-      "invalidUrl": "URL Meshtastic no válida"
+      "invalidUrl": "URL Rastreador Híbrido no válida"
     },
     "channelPrefix": "Channel: ",
     "primary": "Primary ",
@@ -62,7 +62,7 @@
     },
     "httpConnection": {
       "label": "IP Address/Hostname",
-      "placeholder": "000.000.000.000 / meshtastic.local"
+      "placeholder": "000.000.000.000 / rastreador-hibrido.local"
     },
     "serialConnection": {
       "noDevicesPaired": "No devices paired yet.",
@@ -117,10 +117,10 @@
     "loseKeysWarning": "If you lose your keys, you will need to reset your device.",
     "secureBackup": "Its important to backup your public and private keys and store your backup securely!",
     "footer": "=== END OF KEYS ===",
-    "header": "=== MESHTASTIC KEYS FOR {{longName}} ({{shortName}}) ===",
+    "header": "=== RASTREADOR HIBRIDO KEYS FOR {{longName}} ({{shortName}}) ===",
     "privateKey": "Private Key:",
     "publicKey": "Public Key:",
-    "fileName": "meshtastic_keys_{{longName}}_{{shortName}}.txt",
+    "fileName": "rastreador_hibrido_keys_{{longName}}_{{shortName}}.txt",
     "title": "Backup Keys"
   },
   "pkiBackupReminder": {

@@ -1,4 +1,4 @@
-import LanguageSwitcher from "@components/LanguageSwitcher.tsx";
+
 import { Button } from "@components/UI/Button.tsx";
 import { Separator } from "@components/UI/Separator.tsx";
 import { Heading } from "@components/UI/Typography/Heading.tsx";
@@ -26,7 +26,7 @@ export const Dashboard = () => {
           <Heading as="h3">{t("dashboard.title")}</Heading>
           <Subtle>{t("dashboard.description")}</Subtle>
         </div>
-        <LanguageSwitcher />
+
       </div>
 
       <Separator />

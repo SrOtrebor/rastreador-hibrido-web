@@ -27,8 +27,8 @@
     "submit": "Enviar"
   },
   "app": {
-    "title": "Meshtastic",
-    "fullTitle": "Cliente Web Meshtastic"
+    "title": "Rastreador Híbrido",
+    "fullTitle": "Cliente Web Rastreador Híbrido"
   },
   "loading": "Cargando...",
   "unit": {
@@ -117,7 +117,7 @@
   },
   "nodeUnknownPrefix": "!",
   "unset": "No Configurado",
-  "fallbackName": "Meshtastic {{last4}}",
+  "fallbackName": "Rastreador Híbrido {{last4}}",
   "node": "Nodo",
   "formValidation": {
     "unsavedChanges": "Cambios no guardados",

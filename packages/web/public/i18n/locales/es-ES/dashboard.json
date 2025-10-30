@@ -1,7 +1,7 @@
 {
   "dashboard": {
     "title": "Dispositivos conectados",
-    "description": "Administra tus dispositivos Meshtastic conectados.",
+    "description": "Administra tus dispositivos Rastreador Híbrido conectados.",
     "connectionType_ble": "BLE",
     "connectionType_serial": "Conexión Serial",
     "connectionType_network": "Conexión Red",

@@ -100,12 +100,7 @@ export const Sidebar = ({ children }: SidebarProps) => {
   }, [currentNodeCountValue, displayedNodeCount]);
 
   const pages: NavLink[] = [
-    {
-      name: t("navigation.messages"),
-      icon: MessageSquareIcon,
-      page: "messages",
-      count: numUnread ? numUnread : undefined,
-    },
+
     { name: t("navigation.map"), icon: MapIcon, page: "map" },
     {
       name: t("navigation.settings"),

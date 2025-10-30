@@ -452,7 +452,7 @@
     },
     "isLicensed": {
       "label": "Licencia de radioaficionado (no necesaria)",
-      "description": "Enable if you are a licensed amateur radio operator, enabling this option disables encryption and is not compatible with the default Meshtastic network."
+      "description": "Enable if you are a licensed amateur radio operator, enabling this option disables encryption and is not compatible with the default Rastreador Híbrido network."
     }
   }
 }
